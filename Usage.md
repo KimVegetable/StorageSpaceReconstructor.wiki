@@ -1,4 +1,4 @@
-Welcome to the StorageSpaceReconstructor wiki!
+# Usage
 
 ex. Windows 10, Parity Scheme (Testset: https://drive.google.com/drive/folders/1R2Tew9ptw0OxLUR1DhJzn_3GMGY_-ZN-?usp=sharing)
 
