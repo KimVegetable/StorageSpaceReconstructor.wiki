@@ -6,14 +6,14 @@ ex. Windows 10, Parity Scheme (Testset: https://drive.google.com/drive/folders/1
 
 you can get a reconstructed disk. you can analyze this using EnCase, AXIOM, and so on.
 
-level
+### level
 - simple (Simple)
 - 2mirror (Two-way mirror)
 - 3mirror (Three-way mirror)
 - parity (Parity)
 - 2parity (Dual parity)
 
-windows
+### windows
 - win8 (Windows 8)
 - win8.1 (Windows 8.1)
 - win10 (Windows 10)
