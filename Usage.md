@@ -4,7 +4,9 @@ ex. Windows 11, Simple Scheme (Testset: https://drive.google.com/drive/folders/1
 
 `-inputs "E:\5GB.001" "E:\6GB.001" "E:\7GB.001" -output "C:\Users\User\Downloads" -win win11 -level simple`
 
-you can get a reconstructed disk. you can analyze this using EnCase, AXIOM, and so on.
+You can get a reconstructed disk. You can analyze this using EnCase, AXIOM, and so on.
+
+If the disk was not read by EnCase, AXIOM, and FTK Imager, then you can try Active Disk Editor.
 
 ### level list
 - simple (Simple)
