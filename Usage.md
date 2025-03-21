@@ -1,8 +1,8 @@
 # Usage
 
-ex. Windows 10, Parity Scheme (Testset: https://drive.google.com/drive/folders/1R2Tew9ptw0OxLUR1DhJzn_3GMGY_-ZN-?usp=sharing)
+ex. Windows 11, Simple Scheme (Testset: https://drive.google.com/drive/folders/1BHXxNbYoqgVthIc4ys4QPHlx7BzHyMql?usp=drive_link)
 
-`-inputs "E:\10GB.001" "E:\20GB.001" "E:\30GB.001" "E:\40GB.001" -output "C:\Users\User\Downloads" -win Win10 -level Parity`
+`-inputs "E:\5GB.001" "E:\6GB.001" "E:\7GB.001" -output "C:\Users\User\Downloads" -win win11 -level simple`
 
 you can get a reconstructed disk. you can analyze this using EnCase, AXIOM, and so on.
 
@@ -17,6 +17,7 @@ you can get a reconstructed disk. you can analyze this using EnCase, AXIOM, and 
 - win8 (Windows 8)
 - win8.1 (Windows 8.1)
 - win10 (Windows 10)
+- win11 (Windows 11, now available on Simple)
 - winserver2012 (Windows Server 2012)
 - winserver2016 (Windows Server 2016)
 - winserver2019 (Windows Server 2019)
