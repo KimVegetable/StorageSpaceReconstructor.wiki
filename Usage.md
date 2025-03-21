@@ -6,7 +6,7 @@ ex. Windows 11, Simple Scheme (Testset: https://drive.google.com/drive/folders/1
 
 You can get a reconstructed disk. You can analyze this using EnCase, AXIOM, and so on.
 
-If the disk was not read by EnCase, AXIOM, and FTK Imager, then you can try Active Disk Editor.
+If the reconstructed disk is not recognized by EnCase, AXIOM, or FTK Imager, I recommend trying Active Disk Editor as an alternative.
 
 ### level list
 - simple (Simple)
